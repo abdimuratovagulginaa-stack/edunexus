@@ -1,0 +1,9 @@
+
+{
+  "name": "Reading AI - Individual Ta'lim Platformasi",
+  "description": "AI yordamida fanlarni o'rganish va mutolaa qilish platformasi. Login, fanlar tanlovi, qiyinchilik darajalari va AI chat tizimi bilan.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
